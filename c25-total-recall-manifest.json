@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/c25-deploy",
+  "stack": [
+    ".json(6)",
+    ".html(4)",
+    ".md(3)",
+    ".yml(3)"
+  ],
+  "what_it_does": "C25 Confirmed Script",
+  "file_count": 23,
+  "gh_pages_url": "https://faceprintpay.github.io/c25-deploy/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy-agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy-all/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy-linked2/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy-log-dialog/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy-sovereign/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy-to-github/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy-universe/README.md",
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-deploy/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-deploy-agents/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-deploy-all/README.md"
+  ],
+  "synced_at": "2026-12-21T21:18:31.702799"
+}
